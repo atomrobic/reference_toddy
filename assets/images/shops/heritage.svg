@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Kerala heritage toddy shop illustration">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9edd2" />
+      <stop offset="100%" stop-color="#fff8e1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky3)" />
+  <rect y="390" width="800" height="210" fill="#a5cda2" />
+  <rect x="160" y="250" width="480" height="170" rx="8" fill="#6d4c41" />
+  <polygon points="130,250 400,120 670,250" fill="#8f6f64" />
+  <rect x="360" y="300" width="80" height="120" fill="#fff8e1" />
+  <rect x="230" y="300" width="70" height="65" fill="#f7efd9" />
+  <rect x="500" y="300" width="70" height="65" fill="#f7efd9" />
+  <ellipse cx="90" cy="210" rx="65" ry="50" fill="#1b5e20" />
+  <ellipse cx="710" cy="210" rx="65" ry="50" fill="#2f7d34" />
+</svg>

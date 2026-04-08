@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Kerala harbor inspired illustration">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4ead0" />
+      <stop offset="100%" stop-color="#f7f0d9" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky2)" />
+  <rect y="360" width="800" height="240" fill="#97c59b" />
+  <rect x="90" y="250" width="210" height="120" rx="8" fill="#6d4c41" />
+  <polygon points="70,250 195,170 320,250" fill="#9f7e73" />
+  <rect x="150" y="280" width="45" height="55" fill="#fff8e1" />
+  <rect x="430" y="220" width="15" height="170" fill="#1b5e20" />
+  <polygon points="445,240 520,275 445,310" fill="#2f7d34" />
+  <path d="M120 440c95 24 190 24 285 0 95-24 190-24 285 0" stroke="#f8f3df" stroke-width="12" fill="none" opacity="0.8"/>
+</svg>

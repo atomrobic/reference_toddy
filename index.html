@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kerala Toddy Trails - Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-main">Kerala Toddy Trails</span>
+        <span class="brand-sub malayalam">കേരള ടോഡി ട്രെയിൽസ്</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="list.html">Browse Shops</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-panel home-hero">
+      <div class="overlay"></div>
+      <div class="hero-content two-col">
+        <div>
+          <p class="eyebrow">Toddy Shop Locator</p>
+          <h1>Find Authentic Toddy Shops Across Kerala</h1>
+          <p class="malayalam hero-ml">കേരളത്തിലെ മികച്ച കള്ളുഷാപ്പുകൾ എളുപ്പത്തിൽ കണ്ടെത്തൂ</p>
+          <p class="hero-copy">Browse by district, explore bilingual details, and discover community reviews in one clean experience.</p>
+        </div>
+        <form id="homeSearchForm" class="search-card">
+          <label for="homeDistrict">Select District</label>
+          <select id="homeDistrict" name="district"></select>
+          <button type="submit">Search Shops</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section-head-row">
+      <h2>Featured Shops</h2>
+      <a href="list.html">View all</a>
+    </section>
+
+    <section id="featuredGrid" class="card-grid cols-3"></section>
+  </main>
+
+  <div id="reviewModal" class="modal hidden" aria-hidden="true">
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalShopName">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Close">×</button>
+      <div class="modal-header">
+        <img id="modalShopImage" src="" alt="Shop" />
+        <div class="modal-header-body">
+          <h3 id="modalShopName"></h3>
+          <p id="modalShopNameMl" class="malayalam muted"></p>
+          <p id="modalSummary" class="rating-row"></p>
+        </div>
+      </div>
+
+      <div class="modal-tabs" id="modalTabs" role="tablist">
+        <button class="modal-tab active" role="tab" data-tab="overview">Overview</button>
+        <button class="modal-tab" role="tab" data-tab="food">Food</button>
+        <button class="modal-tab" role="tab" data-tab="toddy">Toddy</button>
+        <button class="modal-tab" role="tab" data-tab="hygiene">Hygiene</button>
+        <button class="modal-tab" role="tab" data-tab="service">Service</button>
+      </div>
+
+      <div id="modalTabContent" class="modal-content-area"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/index.js"></script>
+</body>
+</html>
